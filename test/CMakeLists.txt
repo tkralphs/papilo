@@ -60,6 +60,7 @@ add_executable(unit_test TestMain.cpp
         papilo/presolve/SimplifyInequalitiesTest.cpp
         papilo/presolve/SparsifyTest.cpp
         papilo/presolve/CliqueMergingTest.cpp
+        papilo/presolve/CliqueStrengtheningTest.cpp
 
         ${BOOST_REQUIRED_TEST_FILES}
         ${PAPILOLIB_TEST_FILE})
@@ -235,6 +236,19 @@ set(unit_tests
         #CliqueMerging
         "clique-merging-basic"
         "clique-merging-cover"
+
+        #CliqueStrengthening
+        "clique-strengthening-edges"
+        "clique-strengthening-conflicts-of-other-rows"
+        "clique-strengthening-complemented-literal"
+        "clique-strengthening-keeps-rows-that-fix"
+        "clique-strengthening-greater-equal"
+        "clique-strengthening-contained-row"
+        "clique-strengthening-no-clique"
+        "clique-strengthening-apply"
+        "clique-strengthening-overlapping-cliques-apply"
+        "clique-strengthening-large-extension-apply"
+        "clique-strengthening-greedy-adds-one-of-nonadjacent"
 
         ${PAPILOLIB_TESTS}
         ${BOOST_REQUIRED_TESTS}

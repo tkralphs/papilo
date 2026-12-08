@@ -346,6 +346,7 @@ add_library(papilo-core STATIC
    src/papilo/presolvers/Sparsify.cpp
    src/papilo/presolvers/SimplifyInequalities.cpp
    src/papilo/presolvers/CliqueMerging.cpp
+   src/papilo/presolvers/CliqueStrengthening.cpp
    ${roundingsat_source_files}
   )
 
@@ -512,6 +513,7 @@ install(FILES
    ${PROJECT_SOURCE_DIR}/src/papilo/presolvers/SingletonStuffing.hpp
    ${PROJECT_SOURCE_DIR}/src/papilo/presolvers/Sparsify.hpp
    ${PROJECT_SOURCE_DIR}/src/papilo/presolvers/CliqueMerging.hpp
+   ${PROJECT_SOURCE_DIR}/src/papilo/presolvers/CliqueStrengthening.hpp
    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/papilo/presolvers)
 
 install(FILES
